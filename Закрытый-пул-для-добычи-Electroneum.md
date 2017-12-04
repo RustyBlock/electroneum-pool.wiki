@@ -3,7 +3,10 @@
 Планируется регистрация пользователей на сайте пула.
 
 ## Настройки пула
-Используйте программы и настройки, описанные на официальном сайте Electroneum: https://downloads.electroneum.com/ заменив eupool.electroneum.com:3333 на cryptoharbour.westeurope.cloudapp.azure.com:23333
+Используйте программы и настройки, описанные на официальном сайте Electroneum: https://downloads.electroneum.com/ заменив eupool.electroneum.com:3333 на etn.rustylock.club:23333
+
+### Поддержка **SSL** 
+stratum+ssl://etn.rustylock.club:27443
 
 ### Управление сложностью
 Указывайте желаемую сложность после адреса кошелька и точки ".", например etnkCg2XsNghSa2f6ckETNCP6EHuhemP1ecnPW9ikVcaHMDFkQ1vtE2CY19NPEkFp73ygx3VfUCXD5JJGyKx6HXy2kfDi4eHTu.100000 установит постоянную величину сложности в 100 тысяч.
